@@ -112,7 +112,7 @@ reassigned.
   Existing symlinks are never replaced.
 
 Shell syntax, tmux configuration, fzf initialization, and project-session
-behavior were tested on Ubuntu 24.04 in this environment. Full Neovim startup
-is currently blocked by a pre-existing missing `nvim-treesitter.configs`
-module in the installed plugin state. WSL2 and other Linux distributions have
-not been tested here.
+behavior were tested on Ubuntu 24.04 in this environment. The Neovim config
+uses the `nvim-treesitter` `master` branch for its `configs` API on Neovim 0.11.
+If a previous installation pulled `main` and reports a missing
+`nvim-treesitter.configs` module, rerun the installer and reopen Neovim.

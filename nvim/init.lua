@@ -160,6 +160,7 @@ require("lazy").setup({
     -------------------------------------------------------
     {
       "nvim-treesitter/nvim-treesitter",
+      branch = "master", -- Keep the configs API on Neovim 0.11.
       build = ":TSUpdate",
       config = function()
         require("nvim-treesitter.configs").setup({
